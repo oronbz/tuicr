@@ -366,6 +366,7 @@ impl App {
                 }
             }
         }
+        self.autosave_marks();
     }
 
     pub fn guide_group_title(&self, group: GuideGroup) -> String {
